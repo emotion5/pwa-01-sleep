@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calm Sounds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+    <div id="app">
+        <div class="button-container">
+            <button id="btn-rain" class="sound-button">Rain</button>
+            <button id="btn-snow" class="sound-button">Snow</button>
+            <button id="btn-stream" class="sound-button">Stream</button>
+            <button id="btn-birds" class="sound-button">Birds</button>
+        </div>
+    </div>
+
+    <audio id="audio-rain" src="sounds/rain.mp3" loop></audio>
+    <audio id="audio-snow" src="sounds/snow.mp3" loop></audio>
+    <audio id="audio-stream" src="sounds/stream.mp3" loop></audio>
+    <audio id="audio-birds" src="sounds/birds.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
